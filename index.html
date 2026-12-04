@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Utama — Portal Operasional & Tracking JR</title>
+  <link rel="stylesheet" href="./css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <div class="main-wrapper">
+    <header class="topbar">
+      <button class="menu-toggle-btn" id="openSidebarBtn" aria-label="Buka Menu">☰</button>
+      <div class="topbar-title">
+        <h1>Dashboard Utama</h1>
+        <p>Ringkasan status Job Request (JR) & akses modul operasional</p>
+      </div>
+    </header>
+
+    <main class="content-area">
+      <section class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-label">Total JR Terdaftar</div>
+          <div class="stat-value" id="statTotal">-</div>
+        </div>
+        <div class="stat-card warning">
+          <div class="stat-label">Menunggu Print Admin</div>
+          <div class="stat-value" id="statWaiting">-</div>
+        </div>
+        <div class="stat-card info">
+          <div class="stat-label">Sudah Diprint (Di Admin)</div>
+          <div class="stat-value" id="statPrinted">-</div>
+        </div>
+        <div class="stat-card success">
+          <div class="stat-label">Diserahkan ke Maintenance</div>
+          <div class="stat-value" id="statMaintenance">-</div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 style="font-size: 16px; margin-bottom: 8px;">Selamat Datang di Portal Tracking Job Request</h2>
+        <p style="font-size: 13px; color: #4b5563; line-height: 1.6; margin-bottom: 16px;">
+          Gunakan menu navigasi di sebelah kiri untuk membuka halaman <strong>Tracking JR</strong> dan memantau posisi dokumen JR dari pengajuan Google Form, proses cetak Admin, hingga penyerahan fisik ke tim Maintenance.
+        </p>
+        <a href="./tracking-jr.html" class="btn btn-primary">Buka Halaman Tracking JR →</a>
+      </section>
+    </main>
+  </div>
+
+  <script src="./js/supabase-config.js"></script>
+  <script src="./js/layout.js"></script>
+  <script src="./js/index.js"></script>
+</body>
+</html>
